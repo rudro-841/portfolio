@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Faysal Ahmed Rudro | CSE Student</title>
+    <script>
+      const savedTheme = localStorage.getItem("portfolio-theme");
+      const systemTheme = window.matchMedia("(prefers-color-scheme: light)")
+        .matches
+        ? "light"
+        : "dark";
+      document.documentElement.dataset.theme = savedTheme || systemTheme;
+    </script>
+    <link rel="stylesheet" href="style.css?v=3" />
+  </head>
+  <body>
+    <a class="skip-link" href="#about">Skip to content</a>
+
+    <nav>
+      <a class="logo" href="#" aria-label="Go to top"
+        >FAYSAL AHMED RUDRO<span>.</span></a
+      >
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-controls">
+        <button
+          class="theme-toggle"
+          type="button"
+          aria-label="Switch to light mode"
+          title="Switch to light mode"
+        >
+          <svg
+            class="theme-icon theme-icon-sun"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="4"></circle>
+            <path
+              d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"
+            ></path>
+          </svg>
+          <svg
+            class="theme-icon theme-icon-moon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
+            <path
+              d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.5 8.5 0 1 0 20.2 15.4Z"
+            ></path>
+          </svg>
+        </button>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="hero">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Available for opportunities</p>
+          <h1>Faysal Ahmed<br /><strong>Rudro</strong></h1>
+          <p class="subtitle"><span id="typing"></span></p>
+          <p class="hero-intro">
+            CSE student at Eastern University of Bangladesh passionate about
+            algorithms, machine learning, and turning data into useful insights.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects"
+              >Explore my work <span>↗</span></a
+            >
+            <a class="btn btn-secondary" href="#contact">Let's talk</a>
+          </div>
+        </div>
+
+        <aside class="hero-aside" aria-label="Profile highlights">
+          <div class="terminal-card">
+            <div class="terminal-bar">
+              <span></span><span></span><span></span>
+              <p>profile.py</p>
+            </div>
+            <pre><code><i>class</i> Developer:
+  name = "Rudro"
+  field = "Machine Learning"
+  tools = ["Python", "Jupyter", "SQL"]
+  mindset = "Learn. Build. Improve."</code></pre>
+          </div>
+          <div class="stats-row">
+            <div class="stat">
+              <strong>3.93</strong><span>Current GPA</span>
+            </div>
+            <div class="stat"><strong>ML</strong><span>Focus area</span></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>
+        I'm a Computer Science student with strong problem-solving skills and a
+        growing interest in machine learning, data science, competitive
+        programming, and web development. I enjoy working with Python and
+        Jupyter Notebook to explore datasets, train models, evaluate
+        performance, and communicate insights through visualizations. I combine
+        my competitive programming experience with teaching and leadership to
+        learn and build consistently.
+      </p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="timeline">
+        <div class="item">
+          <div class="item-top">
+            <h3>Eastern University of Bangladesh</h3>
+            <span class="date">2023 – Present</span>
+          </div>
+          <p>B.Sc in Computer Science and Engineering · GPA 3.93 / 4.00</p>
+        </div>
+        <div class="item">
+          <div class="item-top">
+            <h3>Mohammadpur Kendriya College</h3>
+            <span class="date">2019 – 2021</span>
+          </div>
+          <p>Higher Secondary Certificate (HSC) · GPA 5.00 / 5.00</p>
+        </div>
+        <div class="item">
+          <div class="item-top">
+            <h3>Sher-E-Bangla Nagar Govt. Boys High School</h3>
+            <span class="date">2008 – 2019</span>
+          </div>
+          <p>Secondary School Certificate (SSC) · GPA 4.33 / 5.00</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <h4 class="skill-title">Programming</h4>
+      <div class="skills">
+        <span>C</span><span>C++</span><span>Python</span><span>Java</span>
+      </div>
+      <h4 class="skill-title">Machine Learning & Data Science</h4>
+      <div class="skills">
+        <span>Jupyter Notebook</span><span>NumPy</span><span>Pandas</span
+        ><span>Scikit-learn</span><span>Matplotlib</span
+        ><span>Data Visualization</span><span>Exploratory Data Analysis</span>
+      </div>
+      <h4 class="skill-title">Web</h4>
+      <div class="skills">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        <span>React</span>
+      </div>
+      <h4 class="skill-title">Database & Tools</h4>
+      <div class="skills">
+        <span>SQL</span><span>XAMPP</span><span>Git</span>
+      </div>
+      <h4 class="skill-title">Languages</h4>
+      <div class="skills">
+        <span>English</span><span>Bangla</span><span>Deutsch</span>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience & Achievements</h2>
+       <div class="timeline">
+        <div class="item">
+          <div class="item-top">
+            <h3>Campus Ambassador (2026)</h3>
+            <span class="date">Patho LTD</span>
+          </div>
+          <p>Represented Eastern University for Pathao’s Campus Elevation Program, coordinating on-campus outreach, student clubs, career events, and brand initiatives.</p>
+        </div>
+      <div class="timeline">
+        <div class="item">
+          <div class="item-top">
+            <h3>General Secretary (2026-2027)</h3>
+            <span class="date">Eastern University Computing Club</span>
+          </div>
+          <p>Led and organized technical events and workshops.</p>
+        </div>
+        <div class="item">
+          <div class="item-top">
+            <h3>Instructor</h3>
+            <span class="date">Basic C & CPP Programming Workshops</span>
+          </div>
+          <p>Taught foundational programming concepts to beginners.</p>
+        </div>
+        <div class="item">
+          <div class="item-top">
+            <h3>2nd Runner-Up</h3>
+            <span class="date">2025</span>
+          </div>
+          <p>Intra University Programming Contest</p>
+        </div>
+        <div class="item">
+          <div class="item-top">
+            <h3>2nd Place</h3>
+            <span class="date">2023</span>
+          </div>
+          <p>Intra University ICT Olympiad</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>End-to-End ML Project</h3>
+          <p>
+            Build a complete model: data cleaning, EDA, training, evaluation,
+            and prediction.
+          </p>
+          <span class="tag">Python · Scikit-learn · Jupyter</span>
+        </div>
+        <div class="card">
+          <h3>Data Analysis Project</h3>
+          <p>
+            Explore a real dataset and present findings through clear charts and
+            insights.
+          </p>
+          <span class="tag">Pandas · NumPy · Visualization</span>
+        </div>
+        <div class="card">
+          <h3>ML Notebook Collection</h3>
+          <p>
+            Document experiments, model comparisons, preprocessing, and reusable
+            workflows.
+          </p>
+          <span class="tag">Jupyter · ML · Data Science</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Open to internships and collaborations.</p>
+      <div class="contact-links">
+        <a
+          class="contact-link"
+          href="mailto:rudro.841@gmail.com"
+          aria-label="Email Rudro"
+          title="Email"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M3.75 5.75h16.5v12.5H3.75zM4.5 6.5l7.5 6 7.5-6"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </a>
+        <a
+          class="contact-link"
+          href="https://github.com/rudro-841"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub"
+          title="GitHub"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M12 2.4a9.8 9.8 0 0 0-3.1 19.1c.5.1.7-.2.7-.5v-1.9c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 0 1.6 1 1.6 1 .9 1.6 2.4 1.1 2.9.9.1-.7.4-1.1.7-1.4-2.2-.3-4.6-1.1-4.6-4.9 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.8-2.3 4.6-4.6 4.9.4.3.7 1 .7 2V21c0 .3.2.6.7.5A9.8 9.8 0 0 0 12 2.4Z"
+            />
+          </svg>
+        </a>
+        <a
+          class="contact-link"
+          href="https://www.linkedin.com/in/faysal-ahmed-rudro-8ba098232"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn"
+          title="LinkedIn"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M5.3 7.7H2.2V21h3.1V7.7ZM3.8 2A1.8 1.8 0 1 0 3.8 5.6 1.8 1.8 0 0 0 3.8 2ZM21 13.3c0-4-2.1-5.9-5-5.9-2.3 0-3.3 1.3-3.9 2.1V7.7H9V21h3.1v-6.6c0-1.7.3-3.4 2.5-3.4 2.1 0 2.1 2 2.1 3.5V21H21v-7.7Z"
+            />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
