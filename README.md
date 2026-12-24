@@ -2,6 +2,10 @@
 
 A responsive personal portfolio website for Faysal Ahmed Rudro, a Computer Science and Engineering student with interests in machine learning, data science, competitive programming, and web development.
 
+## Live Demo
+
+[https://rudro-841.github.io/portfolio/](https://rudro-841.github.io/portfolio/)
+
 ## Features
 
 - Responsive desktop and mobile layout
